@@ -1,0 +1,11 @@
+{
+  "name": "feria-andina",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "test": "npm --prefix web test",
+    "typecheck": "npm --prefix web run typecheck"
+  }
+}
